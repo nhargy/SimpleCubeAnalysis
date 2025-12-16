@@ -1,0 +1,14 @@
+build/
+logs/
+.vscode/
+lib/
+*.root
+scratchpads/
+loc_data/
+
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+*.nbconvert.ipynb
+*.jupyterlab-workspace
+*.jupyterlab-settings
